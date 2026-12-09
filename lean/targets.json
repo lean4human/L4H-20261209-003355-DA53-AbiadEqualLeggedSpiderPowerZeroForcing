@@ -9,5 +9,36 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261209-003355-DA53-AbiadEqualLeggedSpiderPowerZeroForcing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that for all integers $m\\ge 2$, $k\\ge 1$, and $\\ell\\ge k+1$, the ordinary zero forcing number satisfies $Z(S_m(\\ell)^k)=(m-1)k$.",
+          "title": "Abiad–Flagg–Ghasemi Nezhad–Zeijlemaker Conjecture 10 on zero forcing powers of equal-legged spiders",
+          "value": "This determines whether the tail forcing set of Proposition 9 is optimal for every equal leg length in the stated range."
+        },
+        "zh": {
+          "statement": "证明或否证：对所有满足 $m\\ge 2$、$k\\ge 1$、$\\ell\\ge k+1$ 的整数 $m,k,\\ell$，都有 $Z(S_m(\\ell)^k)=(m-1)k$，其中 $Z$ 表示普通零迫数。",
+          "title": "Abiad、Flagg、Ghasemi Nezhad 与 Zeijlemaker 关于等长腿蜘蛛图幂的零迫数的猜想 10",
+          "value": "本猜想判定在给定范围内，命题 9 选取的各腿末端顶点集合是否总能达到最小零迫集的大小。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Aida Abiad",
+          "Mary Flagg",
+          "Sina Ghasemi Nezhad",
+          "Sjanne Zeijlemaker"
+        ],
+        "locator": "§3, Conjecture 10, p. 7. The spider definition and the upper bound are on pp. 6–7 in and around Proposition 9.",
+        "path": "README.md",
+        "prior_credit": "Abiad, Flagg, Ghasemi Nezhad and Zeijlemaker posed Conjecture 10 and proved the matching upper bound in Proposition 9. The fixed TrureTuring archive gives a full written argument and formalizes the original equality in SpiderPowerZeroForcing.result. Its lower bound uses a rational matrix with exact edge support and a large right kernel.",
+        "revision": "12b836bec1ecb2b37570dcb73bc3cc7808449a1a",
+        "sha256": "c9b1c0d199a675657c6337613d766aa13d3a633e6f2a84b7fcf9fb9cdf00464b"
+      },
+      "state": "preparing",
+      "target_digest": "76724e95cf5d127002b72ce4e8cd3e18cd7a7058c59d6e149937ee0dbbb9fda4"
+    }
+  }
 }
