@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The bounds are inclusive. At m = 2 the spider is a path on 2 ell + 1 vertices. The graph also includes the first power k = 1 and the shortest permitted leg length ell = k + 1.",
+      "clause": "spider-vertices",
+      "conclusion": "The vertex type represents all m ell + 1 vertices of the paper’s spider.",
+      "definitions": "The Option type adds one center to the product of the leg and depth index types.",
+      "dependencies": "The frozen target uses four Mathlib imports for simple graphs, natural distance, finite cardinalities and the natural infimum. The definitions require no assumed zero forcing theorem.",
+      "hypotheses": "The target permits the path case m = 2 and uses a single common leg length ell.",
+      "nonvacuity": "The triple (m,k,ell) = (2,1,2) satisfies all hypotheses, and the corresponding graph is a path on five vertices. For every permitted triple the full vertex set witnesses an admissible seed cardinality.",
+      "quantifiers": "For every allowed m and ell there are exactly m indexed legs with ell positive depths each.",
+      "scope_and_credit": "Conjecture 10 concerns equal-length spider legs and ordinary powers. Conjecture 12 concerns Cartesian grid powers, and the TxGraffiti inequality concerns consecutive powers of arbitrary graphs. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bounds are inclusive. At m = 2 the spider is a path on 2 ell + 1 vertices. The graph also includes the first power k = 1 and the shortest permitted leg length ell = k + 1.",
+      "clause": "ordinary-graph-power",
+      "conclusion": "The adjacency predicate models the ordinary kth graph power.",
+      "definitions": "The center and the positive depths 1 through ell on each of m legs are the vertices. Same-leg distance is the absolute difference of depths, cross-leg distance is their sum, and center-to-leg distance is the depth. The graph power uses the same vertex set and an edge precisely for a pair of distinct vertices whose tree distance is at most k.",
+      "dependencies": "The frozen target uses four Mathlib imports for simple graphs, natural distance, finite cardinalities and the natural infimum. The definitions require no assumed zero forcing theorem.",
+      "hypotheses": "The bound is inclusive and the inequality of vertices enforces simplicity.",
+      "nonvacuity": "The triple (m,k,ell) = (2,1,2) satisfies all hypotheses, and the corresponding graph is a path on five vertices. For every permitted triple the full vertex set witnesses an admissible seed cardinality.",
+      "quantifiers": "The distance formulas apply to every pair of original vertices.",
+      "scope_and_credit": "Conjecture 10 concerns equal-length spider legs and ordinary powers. Conjecture 12 concerns Cartesian grid powers, and the TxGraffiti inequality concerns consecutive powers of arbitrary graphs. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bounds are inclusive. At m = 2 the spider is a path on 2 ell + 1 vertices. The graph also includes the first power k = 1 and the shortest permitted leg length ell = k + 1.",
+      "clause": "color-change-rule",
+      "conclusion": "All vertices are in the black closure exactly when the initial set forces the whole finite graph.",
+      "definitions": "The seed constructor makes the initial set black. The force constructor requires a black source adjacent to w and every other neighbor already black. A chronological force gives a derivation by induction on the chronology. Conversely, in this finite graph the histories for the source and its other neighbors can be concatenated, skipping already-black targets. If w is still white, it is then the unique white neighbor. Concatenating the histories for all vertices gives an ordinary chronological forcing sequence.",
+      "dependencies": "The frozen target uses four Mathlib imports for simple graphs, natural distance, finite cardinalities and the natural infimum. The definitions require no assumed zero forcing theorem.",
+      "hypotheses": "The source is black and adjacent to the target. Every other adjacent vertex is black.",
+      "nonvacuity": "The triple (m,k,ell) = (2,1,2) satisfies all hypotheses, and the corresponding graph is a path on five vertices. For every permitted triple the full vertex set witnesses an admissible seed cardinality.",
+      "quantifiers": "For every initial black set and each candidate forcing pair, test the adjacent vertices of the black source.",
+      "scope_and_credit": "Conjecture 10 concerns equal-length spider legs and ordinary powers. Conjecture 12 concerns Cartesian grid powers, and the TxGraffiti inequality concerns consecutive powers of arbitrary graphs. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bounds are inclusive. At m = 2 the spider is a path on 2 ell + 1 vertices. The graph also includes the first power k = 1 and the shortest permitted leg length ell = k + 1.",
+      "clause": "minimum-seed-size",
+      "conclusion": "The resulting natural number is the ordinary zero forcing number of the chosen graph.",
+      "definitions": "The natural infimum over the cardinalities of all forcing Finsets is their minimum because the full finite vertex set forces by the seed constructor.",
+      "dependencies": "The frozen target uses four Mathlib imports for simple graphs, natural distance, finite cardinalities and the natural infimum. The definitions require no assumed zero forcing theorem.",
+      "hypotheses": "Every graph in the target has a finite vertex type.",
+      "nonvacuity": "The triple (m,k,ell) = (2,1,2) satisfies all hypotheses, and the corresponding graph is a path on five vertices. For every permitted triple the full vertex set witnesses an admissible seed cardinality.",
+      "quantifiers": "The minimization ranges over all finite initial vertex sets whose closure is the entire graph.",
+      "scope_and_credit": "Conjecture 10 concerns equal-length spider legs and ordinary powers. Conjecture 12 concerns Cartesian grid powers, and the TxGraffiti inequality concerns consecutive powers of arbitrary graphs. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bounds are inclusive. At m = 2 the spider is a path on 2 ell + 1 vertices. The graph also includes the first power k = 1 and the shortest permitted leg length ell = k + 1.",
+      "clause": "universal-equality",
+      "conclusion": "The conclusion is the full equality Z(S_m(ell)^k) = (m − 1)k, with ordinary zero forcing.",
+      "definitions": "Both sides are natural numbers. At m ≥ 2, natural subtraction agrees with integer m − 1.",
+      "dependencies": "The frozen target uses four Mathlib imports for simple graphs, natural distance, finite cardinalities and the natural infimum. The definitions require no assumed zero forcing theorem.",
+      "hypotheses": "There are exactly three inequalities, with no extra structural or spectral hypotheses.",
+      "nonvacuity": "The triple (m,k,ell) = (2,1,2) satisfies all hypotheses, and the corresponding graph is a path on five vertices. For every permitted triple the full vertex set witnesses an admissible seed cardinality.",
+      "quantifiers": "The universal integer parameters satisfy m ≥ 2, k ≥ 1, and ell ≥ k + 1. Each is positive, so the natural-number domain with the same bounds is equivalent.",
+      "scope_and_credit": "Conjecture 10 concerns equal-length spider legs and ordinary powers. Conjecture 12 concerns Cartesian grid powers, and the TxGraffiti inequality concerns consecutive powers of arbitrary graphs. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "954808878cb1f95c513c93afe9d96882d09f2a99893f1b273ca354ab6f82077e",
+  "repository": "lean4human/L4H-20261209-003355-DA53-AbiadEqualLeggedSpiderPowerZeroForcing",
+  "reviewer_operation": "site-review-Dt2XEpim1VYiBHZ7iiDMAuDCFMJH0CTAjj3BRzDlVyw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five clauses cover the spider vertices, graph power, ordinary color rule, minimum initial cardinality and fully quantified equality. The universal integer parameters satisfy m ≥ 2, k ≥ 1, and ell ≥ k + 1. Each is positive, so the natural-number domain with the same bounds is equivalent. The conclusion is the full equality Z(S_m(ell)^k) = (m − 1)k, with ordinary zero forcing. Aida Abiad, Mary Flagg, Sina Ghasemi Nezhad and Sjanne Zeijlemaker posed Conjecture 10 and proved its upper bound in Proposition 9 of arXiv:2610.03892v1. Their lower-bound evidence in that discussion consists of the first-power case and finite computations. TrureTuring records the full equality in Blueprint Theorem 1.4 and in the pinned Lean declaration SpiderPowerZeroForcing.result at dd06a8dfa44d985b88bc969d27ca6029e9092e9c.",
+  "source_digest": "c9b1c0d199a675657c6337613d766aa13d3a633e6f2a84b7fcf9fb9cdf00464b",
+  "target_id": "proposition"
+}
